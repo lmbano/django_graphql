@@ -1,0 +1,23 @@
+Visit http://localhost:8000/graphql to access the GraphiQL interface and run a query like this:
+
+{
+  allBooks {
+    title
+    author
+    publishedDate
+  }
+}
+
+
+
+
+passing books at runtime using graphql 
+
+mutation {
+  createBook(title: "New GraphQL Book", author: "John Doe", publishedDate: "2024-01-01") {
+    book {
+      title
+      author
+    }
+  }
+}
